@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora GUI</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #f7f9fc;
+    color: #2d3748;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+/* Etiquetas */
+QLabel {
+    color: #4a5568;
+    font-size: 10pt;
+    font-weight: 500;
+    background: transparent;
+}
+
+QLabel#label_resultado {
+    color: #4a5568;
+    font-size: 48pt;
+    font-weight: 500;
+    background: transparent;
+}
+
+/* Campos de texto */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d6dee8;
+    border-radius: 8px;
+    padding: 8px 10px;
+    color: #2d3748;
+    selection-background-color: #cfe3ff;
+    selection-color: #1a202c;
+}
+
+QLineEdit:focus {
+    border: 1px solid #7aa7e9;
+    background-color: #ffffff;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #4f8ef7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #3f7de0;
+}
+
+QPushButton:pressed {
+    background-color: #336dcb;
+}
+
+QPushButton:disabled {
+    background-color: #cbd5e0;
+    color: #f7fafc;
+}
+
+/* Botón secundario opcional por nombre */
+QPushButton#secondaryButton {
+    background-color: #ffffff;
+    color: #4a5568;
+    border: 1px solid #d6dee8;
+}
+
+QPushButton#secondaryButton:hover {
+    background-color: #edf2f7;
+}</string>
+  </property>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>20</y>
+     <width>205</width>
+     <height>159</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Número 1</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QLineEdit" name="edit_numero1"/>
+    </item>
+    <item row="1" column="0">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>Número 2</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QLineEdit" name="edit_numero2"/>
+    </item>
+    <item row="2" column="0" colspan="2">
+     <widget class="QPushButton" name="boton_sumar">
+      <property name="text">
+       <string>Sumar</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0" colspan="2">
+     <widget class="QLabel" name="label_resultado">
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+        <weight>62</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QDialog {
+    background-color: #f7f9fc;
+    color: #2d3748;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 10pt;
+}
+
+/* Etiquetas */
+QLabel {
+    color: #4a5568;
+    font-size: 10pt;
+    font-weight: 500;
+    background: transparent;
+}
+
+/* Campos de texto */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d6dee8;
+    border-radius: 8px;
+    padding: 8px 10px;
+    color: #2d3748;
+    selection-background-color: #cfe3ff;
+    selection-color: #1a202c;
+}
+
+QLineEdit:focus {
+    border: 1px solid #7aa7e9;
+    background-color: #ffffff;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #4f8ef7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #3f7de0;
+}
+
+QPushButton:pressed {
+    background-color: #336dcb;
+}
+
+QPushButton:disabled {
+    background-color: #cbd5e0;
+    color: #f7fafc;
+}
+
+/* Botón secundario opcional por nombre */
+QPushButton#secondaryButton {
+    background-color: #ffffff;
+    color: #4a5568;
+    border: 1px solid #d6dee8;
+}
+
+QPushButton#secondaryButton:hover {
+    background-color: #edf2f7;
+}</string>
+      </property>
+      <property name="text">
+       <string>0</string>
+      </property>
+      <property name="scaledContents">
+       <bool>false</bool>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
